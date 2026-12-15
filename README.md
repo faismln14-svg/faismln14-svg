@@ -237,14 +237,52 @@ PT Dharma Perkasa Gemilang (Mulia Group) · 2024–2025
 ---
 
 
+
 ## 🏅 CERTIFICATIONS & DOCUMENTS
 
-| Certificate / Document | Description | Link |
-|---|---|---|
-| K3 – Pesawat Angkat dan Angkut | Occupational Health & Safety | View Certificate |
-| Google Gemini | AI & Technology | [View Certificate](https://github.com/faismln14-svg/portofolio-pais/blob/main/sertifikat-google-gemini.pdf) |
-| P3 UHAMKA 2026 | UHAMKA Certificate | [View Certificate](https://github.com/faismln14-svg/portofolio-pais/blob/main/E-Sertificate%20P3%20UHAMKA%202026.pdf) |
-| Curriculum Vitae | M. Fais Maulana | [View CV](https://github.com/faismln14-svg/portofolio-pais/blob/main/cv-m-fais-maulana.pdf) |
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🦺 K3 & Forklift License
+
+Sertifikat K3 Bidang Pesawat Angkat dan Angkut beserta lisensi K3.
+
+[📄 View Certificate](https://github.com/faismln14-svg/portofolio-pais/blob/main/Sertifikat%20K3%20Dan%20Lisensi%20K3%20Bidabg%20pesawat%20angkat%20dan%20angkut.pdf)
+
+</td>
+<td width="50%" valign="top">
+
+### 🤖 Google Gemini
+
+Certificate related to Google Gemini and AI technology.
+
+[📄 View Certificate](https://github.com/faismln14-svg/portofolio-pais/blob/main/sertifikat-google-gemini.pdf)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🎓 P3 UHAMKA 2026
+
+Sertifikat kegiatan P3 UHAMKA.
+
+[📄 View Certificate](https://github.com/faismln14-svg/portofolio-pais/blob/main/E-Sertificate%20P3%20UHAMKA%202026.pdf)
+
+</td>
+<td width="50%" valign="top">
+
+### 📄 Curriculum Vitae
+
+Professional CV of M. Fais Maulana.
+
+[📥 View / Download CV](https://github.com/faismln14-svg/portofolio-pais/blob/main/cv-m-fais-maulana.pdf)
+
+</td>
+</tr>
+</table>
+
 
 
 ---
