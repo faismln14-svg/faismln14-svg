@@ -34,17 +34,17 @@
 
 ## 👨‍💻 ABOUT ME
 
-Hello! I'm **M. Fais Maulana**, an Informatics Engineering student at Universitas Muhammadiyah Prof. Dr. Hamka (UHAMKA).
+Hello! I'm **M. Fais Maulana**, an Informatics Engineering student at **Universitas Muhammadiyah Prof. Dr. Hamka (UHAMKA)**.
 
-I currently work as a **Warehouse Administrator**, with experience in warehouse operations, inventory management, and SAP ERP.
+I currently work as a **Warehouse Administrator**, with practical experience in warehouse operations, inventory control, and SAP ERP.
 
-I'm passionate about technology, information systems, and IT infrastructure. My goal is to develop my career in **IT Support**, focusing on troubleshooting, system administration, networking, and technical support.
+I'm passionate about technology, information systems, and IT infrastructure. My career goal is to grow into an **IT Support professional**, with an interest in technical troubleshooting, application support, system administration, and networking.
 
-I enjoy learning new technologies and building practical projects to solve real-world problems.
+I enjoy learning through hands-on projects, exploring new technologies, and developing practical solutions.
 
 ---
 
-## 🎯 CORE INTERESTS
+## 🎯 AREAS OF INTEREST
 
 <table>
 <tr>
@@ -56,6 +56,7 @@ I enjoy learning new technologies and building practical projects to solve real-
 - Hardware & Software Troubleshooting
 - Operating System Fundamentals
 - Application Support
+- Technical Documentation
 
 </td>
 <td width="50%" valign="top">
@@ -66,28 +67,31 @@ I enjoy learning new technologies and building practical projects to solve real-
 - System Administration
 - Database Management
 - Information Systems
+- IT Infrastructure
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### 📦 WAREHOUSE SYSTEM
+### 📦 WAREHOUSE OPERATIONS
 
 - Warehouse Management
 - Inventory Control
 - SAP ERP
-- Stock Management Systems
+- Stock Monitoring
+- Goods Receiving & Dispatch
 
 </td>
 <td width="50%" valign="top">
 
-### 💻 DEVELOPMENT
+### 💻 WEB DEVELOPMENT
 
-- Web Development
+- HTML & CSS
+- JavaScript
+- PHP & MySQL
+- Web Application Prototyping
 - Database Applications
-- System Prototyping
-- Technical Documentation
 
 </td>
 </tr>
@@ -95,7 +99,7 @@ I enjoy learning new technologies and building practical projects to solve real-
 
 ---
 
-## 🛠️ TECH STACK & TOOLS
+## 🛠️ TECHNOLOGIES & TOOLS
 
 ### Programming & Web Development
 
@@ -124,15 +128,15 @@ I enjoy learning new technologies and building practical projects to solve real-
 <tr>
 <td width="50%" valign="top">
 
-### 📁 Portfolio PAIS
+### 🌐 Portfolio PAIS
 
-Personal portfolio website showcasing my profile, professional experience, certificates, and projects.
+Personal portfolio website presenting my profile, professional experience, education, certificates, and projects.
 
-**Technologies:**
+**Technologies:**  
 HTML · CSS · JavaScript
 
 <a href="https://github.com/faismln14-svg/portofolio-pais">
-  View Repository →
+View Repository →
 </a>
 
 </td>
@@ -140,13 +144,13 @@ HTML · CSS · JavaScript
 
 ### 📦 SIM Pergudangan
 
-Warehouse Management Information System prototype for managing inventory, incoming goods, outgoing goods, and reports.
+A local Warehouse Management Information System prototype for managing product data, incoming and outgoing goods, stock monitoring, and reports.
 
-**Technologies:**
+**Technologies:**  
 HTML · CSS · JavaScript · LocalStorage
 
 <a href="https://github.com/faismln14-svg/sim-pergudangan">
-  View Repository →
+View Repository →
 </a>
 
 </td>
@@ -156,24 +160,24 @@ HTML · CSS · JavaScript · LocalStorage
 
 ### 🔐 SIKBD Project
 
-Sistem Informasi Keamanan Basis Data — an academic project focused on database security management.
+Sistem Informasi Keamanan Basis Data, an academic web application project focused on database security information management.
 
-**Technologies:**
-PHP · Database
+**Technologies:**  
+PHP · MySQL
 
 <a href="https://github.com/faismln14-svg/SIKBD-Project">
-  View Repository →
+View Repository →
 </a>
 
 </td>
 <td width="50%" valign="top">
 
-### 💡 Future Projects
+### 💡 Learning & Development
 
-Continuously developing new projects related to IT Support, system administration, networking, and information technology.
+Continuously exploring IT Support, computer systems, networking, troubleshooting, and application development.
 
-**Focus:**
-Learning · Experimenting · Building
+**Focus:**  
+Learning · Practicing · Building
 
 </td>
 </tr>
@@ -185,13 +189,13 @@ Learning · Experimenting · Building
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=faismln14-svg&show_icons=true&theme=chartreuse-dark&hide_border=true&bg_color=0D1117&title_color=00E676&icon_color=00E676&text_color=FFFFFF" alt="GitHub Statistics"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=faismln14-svg&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00E676&icon_color=00E676&text_color=FFFFFF" alt="GitHub Statistics"/>
 
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=faismln14-svg&layout=compact&theme=chartreuse-dark&hide_border=true&bg_color=0D1117&title_color=00E676&text_color=FFFFFF" alt="Top Languages"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=faismln14-svg&layout=compact&hide_border=true&bg_color=0D1117&title_color=00E676&text_color=FFFFFF" alt="Most Used Languages"/>
 
 <br/>
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=faismln14-svg&bg_color=0D1117&color=00E676&line=00C853&point=FFFFFF&area=true&hide_border=true" alt="Contribution Activity"/>
+<img width="95%" src="https://streak-stats.demolab.com?user=faismln14-svg&theme=dark&hide_border=true&background=0D1117&ring=00E676&fire=00C853&currStreakLabel=00E676" alt="GitHub Streak"/>
 
 </div>
 
@@ -199,25 +203,44 @@ Learning · Experimenting · Building
 
 ## 📚 CURRENTLY LEARNING
 
-- [ ] IT Support Fundamentals
-- [ ] Computer Hardware & Troubleshooting
-- [ ] Computer Networking
-- [ ] Windows & Linux Administration
-- [ ] Database Management
-- [ ] Technical Documentation
+- IT Support Fundamentals
+- Computer Hardware & Troubleshooting
+- Computer Networking
+- Operating System Administration
+- Database Management
+- Technical Support Practices
 
 ---
 
-## 🎓 EDUCATION & EXPERIENCE
+## 🎓 EDUCATION
 
-**Education**
+**Universitas Muhammadiyah Prof. Dr. Hamka (UHAMKA)**  
+S1 Teknik Informatika · 2026–Present
 
-- S1 Teknik Informatika — UHAMKA (2026–Present)
+---
 
-**Professional Experience**
+## 💼 PROFESSIONAL EXPERIENCE
 
-- Warehouse Administrator (2025–Present)
-- Operator Warehouse & Operator Forklift — PT Dharma Perkasa Gemilang (Mulia Group) (2024–2025)
+**Warehouse Administrator**  
+2025–Present
+
+- Warehouse administration and inventory control.
+- Using SAP ERP in warehouse administration activities.
+- Monitoring goods receiving and goods dispatch records.
+
+**Operator Warehouse & Operator Forklift**  
+PT Dharma Perkasa Gemilang (Mulia Group) · 2024–2025
+
+- Experience in warehouse operational activities.
+- Warehouse handling and forklift operation.
+
+---
+
+## 🏅 CERTIFICATIONS
+
+- K3 – Pesawat Angkat dan Angkut
+- Forklift License
+- Google Gemini Certificate
 
 ---
 
@@ -228,11 +251,15 @@ I'm always open to learning, sharing knowledge, and collaborating on technology 
 <div align="center">
 
 <a href="mailto:faismln14@gmail.com">
-  <img src="https://img.shields.io/badge/Email-faismln14%40gmail.com-00C853?style=for-the-badge&logo=gmail&logoColor=white"/>
+<img src="https://img.shields.io/badge/Email-Contact%20Me-00C853?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
 <a href="https://www.linkedin.com/in/muhammad-fais-maulana">
-  <img src="https://img.shields.io/badge/LinkedIn-M%20Fais%20Maulana-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="https://github.com/faismln14-svg">
+<img src="https://img.shields.io/badge/GitHub-Visit%20Profile-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 <br/><br/>
