@@ -1,7 +1,7 @@
 # 👋 Hi, I'm M. Fais Maulana
 
 <p align="center">
-  <img src="./fais-banner.svg" width="100%" alt="FAIS GitHub Banner" />
+  <img src="./fais-banner-neon.png" width="100%" alt="FAIS Neon IT Support Banner" />
 </p>
 
 <h3 align="center">
