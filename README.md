@@ -1,97 +1,120 @@
- <div align="center">
 
-<img src="./fais-banner-neon.png" width="100%" alt="FAIS Neon Banner">
+<div align="center">
 
-# M. Fais Maulana
+<img src="fais-banner-neon.png" width="100%" alt="FAIS Neon Banner"/>
 
-### Warehouse Administrator | Informatics Engineering Student | Aspiring IT Support
+# M. FAIS MAULANA
 
-<p>
-  <a href="mailto:faismln14@gmail.com"><img src="https://img.shields.io/badge/EMAIL-0D1117?style=for-the-badge&logo=gmail&logoColor=00F5A0" alt="Email"></a>
-  <a href="mailto:faismln14@gmail.com"><img src="https://img.shields.io/badge/CONTACT-0D1117?style=for-the-badge&logo=maildotru&logoColor=00F5A0" alt="Contact"></a>
-  <a href="https://www.linkedin.com/in/muhammad-fais-maulana"><img src="https://img.shields.io/badge/LINKEDIN-0D1117?style=for-the-badge&logo=linkedin&logoColor=00F5A0" alt="LinkedIn"></a>
-  <a href="https://www.linkedin.com/in/muhammad-fais-maulana"><img src="https://img.shields.io/badge/CONNECT-0D1117?style=for-the-badge&logo=handshake&logoColor=00F5A0" alt="Connect"></a>
-  <a href="https://github.com/faismln14-svg"><img src="https://img.shields.io/badge/GITHUB-0D1117?style=for-the-badge&logo=github&logoColor=00F5A0" alt="GitHub"></a>
-  <a href="https://github.com/faismln14-svg"><img src="https://img.shields.io/badge/PROFILE-0D1117?style=for-the-badge&logo=github&logoColor=00F5A0" alt="Profile"></a>
-</p>
+### FROM OPERATIONS TO TECHNOLOGY
+
+**Turning knowledge into practical solutions.**
+
+FAIS. · Informatics Engineering · Aspiring IT Support
+
+<a href="mailto:faismln14@gmail.com"><img src="https://img.shields.io/badge/EMAIL-17251F?style=for-the-badge&logo=gmail&logoColor=00F5A0"/></a>
+<a href="https://www.linkedin.com/in/muhammad-fais-maulana"><img src="https://img.shields.io/badge/LINKEDIN-17251F?style=for-the-badge&logo=linkedin&logoColor=00F5A0"/></a>
+<a href="https://github.com/faismln14-svg"><img src="https://img.shields.io/badge/GITHUB-17251F?style=for-the-badge&logo=github&logoColor=00F5A0"/></a>
+<a href="https://faismln14-svg.github.io/portofolio-pais/"><img src="https://img.shields.io/badge/PORTFOLIO-17251F?style=for-the-badge&logo=googlechrome&logoColor=00F5A0"/></a>
 
 </div>
 
 ---
 
-## 👋 About Me
+## 👋 ABOUT ME
 
 Hello! I'm **M. Fais Maulana**, an active undergraduate student in Informatics Engineering at Universitas Muhammadiyah Prof. Dr. Hamka (UHAMKA).
 
 I currently work as a **Warehouse Administrator**, with previous experience as a Warehouse Operator and Forklift Operator at PT Dharma Perkasa Gemilang (Mulia Group).
 
-My professional experience includes warehouse administration, inventory control, warehouse operations, documentation, and using **SAP ERP**.
+My professional experience includes:
 
-I'm interested in information technology, particularly **IT Support, troubleshooting, system administration, networking, database management, and information systems**.
+- Warehouse administration and inventory control.
+- SAP ERP operations and inventory documentation.
+- Daily stock verification and data correction.
+- Incoming and outgoing goods reporting.
+- Warehouse operational activities and material handling.
+- Daily coordination and stock verification during shift handovers with colleagues.
+
+I'm interested in Information Technology, particularly **IT Support, troubleshooting, system administration, computer networking, database management, and information systems**.
 
 I enjoy learning new technologies and developing practical projects to improve my technical skills.
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&duration=3000&pause=1000&color=00F5A0&center=true&vCenter=true&width=650&lines=%3E+Informatics+Engineering+Student;%3E+Warehouse+Administrator;%3E+Aspiring+IT+Support;%3E+Build+%E2%80%A2+Learn+%E2%80%A2+Grow" alt="Typing SVG">
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00F5A0&center=true&vCenter=true&width=650&height=50&lines=%3E+Aspiring+IT+Support;%3E+Warehouse+Administrator;%3E+Informatics+Engineering+Student;%3E+From+Operations+to+Technology" alt="Typing Animation"/>
 </p>
 
 ---
 
-## 🎯 Career Focus
+## 🎯 CAREER FOCUS
 
-- IT Support & Technical Support
-- Hardware and Software Troubleshooting
-- Computer Networking Fundamentals
-- System Administration
-- Database Management
-- Warehouse Management Systems
-
----
-
-## ⚡ Skills & Technologies
-
-### 🖥️ IT Support & System
-
-<p>
-  <img src="https://img.shields.io/badge/IT_Support-0D1117?style=flat&logo=windows&logoColor=00F5A0" alt="IT Support">
-  <img src="https://img.shields.io/badge/Troubleshooting-0D1117?style=flat&logo=linux&logoColor=00F5A0" alt="Troubleshooting">
-  <img src="https://img.shields.io/badge/Networking_Basics-0D1117?style=flat&logo=cisco&logoColor=00F5A0" alt="Networking Basics">
-  <img src="https://img.shields.io/badge/System_Administration-0D1117?style=flat&logo=gnubash&logoColor=00F5A0" alt="System Administration">
-</p>
-
-### 💻 Development & Database
-
-<p>
-  <img src="https://img.shields.io/badge/HTML5-0D1117?style=flat&logo=html5&logoColor=00F5A0" alt="HTML5">
-  <img src="https://img.shields.io/badge/CSS3-0D1117?style=flat&logo=css3&logoColor=00F5A0" alt="CSS3">
-  <img src="https://img.shields.io/badge/JavaScript-0D1117?style=flat&logo=javascript&logoColor=00F5A0" alt="JavaScript">
-  <img src="https://img.shields.io/badge/PHP-0D1117?style=flat&logo=php&logoColor=00F5A0" alt="PHP">
-  <img src="https://img.shields.io/badge/MySQL-0D1117?style=flat&logo=mysql&logoColor=00F5A0" alt="MySQL">
-  <img src="https://img.shields.io/badge/Supabase-0D1117?style=flat&logo=supabase&logoColor=00F5A0" alt="Supabase">
-  <img src="https://img.shields.io/badge/Bootstrap-0D1117?style=flat&logo=bootstrap&logoColor=00F5A0" alt="Bootstrap">
-</p>
-
-### 🏢 Tools & Enterprise Systems
-
-<p>
-  <img src="https://img.shields.io/badge/SAP_ERP-0D1117?style=flat&logo=sap&logoColor=00F5A0" alt="SAP ERP">
-  <img src="https://img.shields.io/badge/GitHub-0D1117?style=flat&logo=github&logoColor=00F5A0" alt="GitHub">
-  <img src="https://img.shields.io/badge/VS_Code-0D1117?style=flat&logo=visualstudiocode&logoColor=00F5A0" alt="VS Code">
-  <img src="https://img.shields.io/badge/Inventory_Control-0D1117?style=flat&logoColor=00F5A0" alt="Inventory Control">
-  <img src="https://img.shields.io/badge/Warehouse_Management-0D1117?style=flat&logoColor=00F5A0" alt="Warehouse Management">
-</p>
+| CAREER INTEREST | FOCUS |
+|:---|:---|
+| 🖥️ IT Support | Technical Support & Troubleshooting |
+| 🌐 Networking | Computer Networking Fundamentals |
+| ⚙️ System Administration | Windows & Linux Fundamentals |
+| 🗄️ Database | Database Management |
+| 🏢 Information Systems | Business & Operational Systems |
 
 ---
 
-## 🚀 Featured Projects
+## ⚡ SKILLS & TECHNOLOGIES
+
+### 🖥️ 01. IT Support & Infrastructure
+
+<p>
+<img src="https://img.shields.io/badge/IT_Support-17251F?style=flat-square&logo=windows&logoColor=00F5A0"/>
+<img src="https://img.shields.io/badge/Troubleshooting-17251F?style=flat-square&logo=ifixit&logoColor=00F5A0"/>
+<img src="https://img.shields.io/badge/Networking_Basics-17251F?style=flat-square&logo=cisco&logoColor=00F5A0"/>
+<img src="https://img.shields.io/badge/System_Administration-17251F?style=flat-square&logo=linux&logoColor=00F5A0"/>
+</p>
+
+### 💻 02. Development & Programming
+
+<p>
+<img src="https://img.shields.io/badge/HTML5-17251F?style=flat-square&logo=html5&logoColor=00F5A0"/>
+<img src="https://img.shields.io/badge/CSS3-17251F?style=flat-square&logo=css3&logoColor=00F5A0"/>
+<img src="https://img.shields.io/badge/JavaScript-17251F?style=flat-square&logo=javascript&logoColor=00F5A0"/>
+<img src="https://img.shields.io/badge/PHP-17251F?style=flat-square&logo=php&logoColor=00F5A0"/>
+<img src="https://img.shields.io/badge/Bootstrap-17251F?style=flat-square&logo=bootstrap&logoColor=00F5A0"/>
+</p>
+
+### 🗄️ 03. Database & Enterprise Systems
+
+<p>
+<img src="https://img.shields.io/badge/MySQL-17251F?style=flat-square&logo=mysql&logoColor=00F5A0"/>
+<img src="https://img.shields.io/badge/Supabase-17251F?style=flat-square&logo=supabase&logoColor=00F5A0"/>
+<img src="https://img.shields.io/badge/SAP_ERP-17251F?style=flat-square&logo=sap&logoColor=00F5A0"/>
+<img src="https://img.shields.io/badge/Inventory_Control-17251F?style=flat-square"/>
+<img src="https://img.shields.io/badge/Warehouse_Management-17251F?style=flat-square"/>
+</p>
+
+### 🛠️ 04. Tools & Workflow
+
+<p>
+<img src="https://img.shields.io/badge/GitHub-17251F?style=flat-square&logo=github&logoColor=00F5A0"/>
+<img src="https://img.shields.io/badge/VS_Code-17251F?style=flat-square&logo=visualstudiocode&logoColor=00F5A0"/>
+<img src="https://img.shields.io/badge/Git-17251F?style=flat-square&logo=git&logoColor=00F5A0"/>
+<img src="https://img.shields.io/badge/XAMPP-17251F?style=flat-square&logo=xampp&logoColor=00F5A0"/>
+</p>
+
+---
+
+## 🚀 FEATURED PROJECTS
 
 ### 01. MSI Service Management
 
-A web-based IT Service Management and Database Security Management prototype developed for an academic project.
+<p align="center">
+<img src="msi-dashboard.webp.png" width="100%" alt="MSI Service Management Dashboard"/>
+</p>
+
+**Web-Based IT Service Management System**
+
+An academic prototype for managing IT service requests, user access, approval workflows, audit logs, and reporting.
 
 **Key Features**
+
 - Service request management.
-- Role-Based Access Control.
+- Role-Based Access Control (RBAC).
 - Client and service management.
 - Approval and processing workflow.
 - Audit logging and reporting.
@@ -99,212 +122,247 @@ A web-based IT Service Management and Database Security Management prototype dev
 
 **Technology:** PHP · MySQL · HTML · CSS · JavaScript · Bootstrap
 
-**Case Study:** Inspired by PT Mastersystem Infotama Tbk.
+**Case Study:** Inspired by PT Mastersystem Infotama Tbk. This is an independent academic prototype, not an official company system.
 
-[![View Project](https://img.shields.io/badge/VIEW_PROJECT-0D1117?style=for-the-badge&logo=github&logoColor=00F5A0)](https://github.com/faisml14-svg/SIKBD-Project)
+[View MSI Repository](https://github.com/faismln14-svg/SIKBD-Project)
+
+<details>
+<summary>View MSI Login Screenshot</summary>
+<br/>
+<img src="msi-login.webp.png" width="100%" alt="MSI Login"/>
+</details>
+
+---
 
 ### 02. SIM Pergudangan
 
-A Warehouse Management Information System prototype designed to simulate warehouse inventory processes.
+<p align="center">
+<img src="sim-dashboard.webp.png" width="100%" alt="SIM Pergudangan Dashboard"/>
+</p>
+
+**Warehouse Management Information System**
+
+A warehouse management prototype designed to simulate inventory processes and warehouse administration.
 
 **Key Features**
+
 - Product data management.
 - Incoming and outgoing goods.
 - Stock monitoring and stock opname.
 - Warehouse location management.
 - Reporting and inventory documentation.
+- User and system settings.
 
 **Technology:** HTML · CSS · JavaScript · LocalStorage
 
-**Project Scope:** Academic prototype using simulated data; not connected to company internal systems.
+**Project Scope:** Academic prototype using simulated data. Not connected to any company's internal system.
 
-[![View Project](https://img.shields.io/badge/VIEW_PROJECT-0D1117?style=for-the-badge&logo=github&logoColor=00F5A0)](https://github.com/faisml14-svg/sim-pergudangan)
+[View SIM Pergudangan Repository](https://github.com/faismln14-svg/sim-pergudangan)
+
+<details>
+<summary>View SIM Pergudangan Login Screenshot</summary>
+<br/>
+<img src="sim-login.webp.png" width="100%" alt="SIM Pergudangan Login"/>
+</details>
+
+---
 
 ### 03. Personal Portfolio FAIS
 
-A personal portfolio website showcasing professional experience, education, certifications, and technology projects.
+<p align="center">
+<img src="home-portofolio.png" width="100%" alt="FAIS Personal Portfolio"/>
+</p>
 
-**Technology:** HTML · CSS · JavaScript
+**Personal Portfolio Website**
 
-[![View Repository](https://img.shields.io/badge/VIEW_PROJECT-0D1117?style=for-the-badge&logo=github&logoColor=00F5A0)](https://github.com/faisml14-svg/portofolio-pais)
+A personal website showcasing my professional profile, work experience, education, certifications, and technology projects.
 
-[![Visit Portfolio](https://img.shields.io/badge/VISIT_PORTFOLIO-0D1117?style=for-the-badge&logo=googlechrome&logoColor=00F5A0)](https://faisml14-svg.github.io/portofolio-pais/)
+**Key Features**
+
+- Professional profile and career overview.
+- Work experience and education.
+- Project showcase.
+- Certifications and achievements.
+- Contact information.
+- Responsive website interface.
+
+**Technology:** HTML · CSS · JavaScript · GitHub Pages
+
+[View Portfolio Repository](https://github.com/faismln14-svg/portofolio-pais) · [Visit Portfolio Website](https://faismln14-svg.github.io/portofolio-pais/)
 
 ---
 
-## 💼 Professional Experience
+## 💼 PROFESSIONAL EXPERIENCE
 
 ### Warehouse Administrator
-
 **2025 – Present**
 
-- Manage warehouse administration and inventory documentation.
-- Monitor inventory information and stock records.
-- Use SAP ERP for warehouse administration.
-- Support warehouse reporting and documentation processes.
+- Manage daily warehouse administration and inventory documentation.
+- Record and monitor incoming and outgoing goods using SAP ERP.
+- Perform daily stock data checks and corrections during shift handovers with colleagues.
+- Verify inventory records to maintain data accuracy.
+- Prepare warehouse reports and maintain operational documentation.
 
-### Operator Warehouse & Operator Forklift
-
+### Warehouse Operator & Forklift Operator
 **PT Dharma Perkasa Gemilang (Mulia Group) · 2024 – 2025**
 
-- Perform warehouse operational activities.
-- Support material handling processes.
-- Operate forklift equipment in accordance with operational procedures.
-- Support warehouse activities and goods handling.
+- Performed warehouse operational activities.
+- Supported material handling and goods movement.
+- Operated forklifts in accordance with operational procedures.
+- Supported warehouse organization and goods handling processes.
 
 ---
 
-## 🎓 Education
+## 🎓 EDUCATION
 
-**Universitas Muhammadiyah Prof. Dr. Hamka (UHAMKA)**
+### Universitas Muhammadiyah Prof. Dr. Hamka (UHAMKA)
 
-S1 Teknik Informatika  
+**S1 Teknik Informatika**
+
 2026 – Present · Active Undergraduate Student
 
+Academic Focus: Information Technology · Programming · Database Management · Information Systems
+
+### SMA Negeri 4 Tambun Selatan
+
+**Senior High School**
+
+2020 – 2023
+
 ---
 
-## 🏅 Certifications & Professional Development
+## 🏅 CERTIFICATIONS & PROFESSIONAL DEVELOPMENT
 
-### 🦺 Occupational Health & Safety (K3)
+### 🦺 01. Occupational Health & Safety (K3)
 
 **01. Lisensi K3 Operator Forklift Kelas 2**
 
-- Category: K3 · Professional Certificate
 - Issuer: Kementerian Ketenagakerjaan RI
 - Issued: 6 August 2024
 - Valid Until: 6 August 2029
 
-[![View Certificate](https://img.shields.io/badge/VIEW_CERTIFICATE-0D1117?style=flat&logo=adobeacrobatreader&logoColor=00F5A0)](https://hwrhozeuzpfquknbmtmq.supabase.co/storage/v1/object/public/certificates/0a580f56-1ac7-4b1f-9558-2fdd84cd309e-Sertifikat-K3-Dan-Lisensi-K3-Bidabg-pesawat-angkat-dan-angkut.pdf)
+[View Certificate](https://hwrhozeuzpfquknbmtmq.supabase.co/storage/v1/object/public/certificates/0a580f56-1ac7-4b1f-9558-2fdd84cd309e-Sertifikat-K3-Dan-Lisensi-K3-Bidabg-pesawat-angkat-dan-angkut.pdf)
 
 **02. Sertifikat Pembinaan Teknis K3 Pesawat Angkat dan Pesawat Angkut**
 
-- Category: K3 · Professional Certificate
 - Issuer: PT Esa Solusi Mandiri
 - Issued: 6 August 2024
 - Valid Until: 6 August 2029
 
-[![View Certificate](https://img.shields.io/badge/VIEW_CERTIFICATE-0D1117?style=flat&logo=adobeacrobatreader&logoColor=00F5A0)](https://hwrhozeuzpfquknbmtmq.supabase.co/storage/v1/object/public/certificates/bc17de3e-8c5c-422e-b26d-2325682a14fb-Sertifikat-K3-Dan-Lisensi-K3-Bidabg-pesawat-angkat-dan-angkut.pdf)
+[View Certificate](https://hwrhozeuzpfquknbmtmq.supabase.co/storage/v1/object/public/certificates/bc17de3e-8c5c-422e-b26d-2325682a14fb-Sertifikat-K3-Dan-Lisensi-K3-Bidabg-pesawat-angkat-dan-angkut.pdf)
 
-### 🤖 Technology & Digital Learning
+### 🤖 02. Technology & Digital Learning
 
 **03. Google Gemini Certificate**
 
-- Category: Technology · AI Learning
 - Issuer: Artificial Intelligence
 - Issued: 21 November 2026
 - Valid Until: 27 November 2029
 
-[![View Certificate](https://img.shields.io/badge/VIEW_CERTIFICATE-0D1117?style=flat&logo=google&logoColor=00F5A0)](https://hwrhozeuzpfquknbmtmq.supabase.co/storage/v1/object/public/certificates/84ec599c-5588-444c-a117-113c2de93ef6-Sertifikat-Goggle-Gemini-Muhammad-Fais-Maulana.pdf)
+[View Certificate](https://hwrhozeuzpfquknbmtmq.supabase.co/storage/v1/object/public/certificates/84ec599c-5588-444c-a117-113c2de93ef6-Sertifikat-Goggle-Gemini-Muhammad-Fais-Maulana.pdf)
 
 **04. Pendidikan Pemakai Perpustakaan**
 
-- Category: Education · Academic Development
 - Issuer: Universitas Muhammadiyah Prof. Dr. Hamka (UHAMKA)
 - Issued: 18 August 2026
 
-[![View Certificate](https://img.shields.io/badge/VIEW_CERTIFICATE-0D1117?style=flat&logo=googleclassroom&logoColor=00F5A0)](https://hwrhozeuzpfquknbmtmq.supabase.co/storage/v1/object/public/certificates/655ebad6-2df3-499b-a446-77341106e090-E-Sertificate-P3-UHAMKA-2026.pdf)
+[View Certificate](https://hwrhozeuzpfquknbmtmq.supabase.co/storage/v1/object/public/certificates/655ebad6-2df3-499b-a446-77341106e090-E-Sertificate-P3-UHAMKA-2026.pdf)
 
 **05. Future Tech Series – AI, Cyber Security & Software Engineering**
 
-- Category: Technology · AI Learning
 - Issuer: FTII UHAMKA
 - Issued: 4 July 2026
 - Topic: AI, Cyber Security & Software Engineering — Challenges and Information Security Threats in the Digitalization 5.0 Era.
 
-[![View Certificate](https://img.shields.io/badge/VIEW_CERTIFICATE-0D1117?style=flat&logo=google&logoColor=00F5A0)](https://hwrhozeuzpfquknbmtmq.supabase.co/storage/v1/object/public/certificates/aaa091c6-baa9-4ae1-8b44-25b9927ed000-E-Sertificate-Webinar-Muhammad-Fais-Maulana.pdf)
+[View Certificate](https://hwrhozeuzpfquknbmtmq.supabase.co/storage/v1/object/public/certificates/aaa091c6-baa9-4ae1-8b44-25b9927ed000-E-Sertificate-Webinar-Muhammad-Fais-Maulana.pdf)
 
 **06. Automation Webinar UiPath x IOH**
 
-- Category: Technology · Automation Learning
 - Issuer: ONE Indonesia
 - Issued: 26 November 2026
 - Certificate Number: 29425/ONE-WEBINAR-SERTIF/XI/2026
 
-[![View Certificate](https://img.shields.io/badge/VIEW_CERTIFICATE-0D1117?style=flat&logo=uipath&logoColor=00F5A0)](https://hwrhozeuzpfquknbmtmq.supabase.co/storage/v1/object/public/certificates/97a76101-9c4c-4d5a-a831-d222d1fb768c-Muhammad-Fais-Maulana.pdf)
+[View Certificate](https://hwrhozeuzpfquknbmtmq.supabase.co/storage/v1/object/public/certificates/97a76101-9c4c-4d5a-a831-d222d1fb768c-Muhammad-Fais-Maulana.pdf)
 
 **07. Webinar Nasional: Kesiapan Bandar Udara dalam Menghadapi Ancaman Keamanan Siber**
 
-- Category: Technology · Cyber Security
 - Issuer: Fakultas Ekonomi dan Bisnis, Universitas Dirgantara Marsekal Suryadarma
 - Issued: 4 January 2025
 - Certificate Number: SERT-FEB/UNSURYA/1/1/2025
 
-[![View Certificate](https://img.shields.io/badge/VIEW_CERTIFICATE-0D1117?style=flat&logo=googlemeet&logoColor=00F5A0)](https://hwrhozeuzpfquknbmtmq.supabase.co/storage/v1/object/public/certificates/c0c4581a-3598-4ad1-9870-c1d251c96cf7-Muhammad-Fais-Maulana-1-.pdf)
+[View Certificate](https://hwrhozeuzpfquknbmtmq.supabase.co/storage/v1/object/public/certificates/c0c4581a-3598-4ad1-9870-c1d251c96cf7-Muhammad-Fais-Maulana-1-.pdf)
 
-### 🏅 Digital Literacy & Professional Development
+### 📚 03. Digital Literacy & Professional Development
 
 **08. Literasi Digital Nasional: Indonesia Makin Cakap Digital**
 
-- Category: Certificate · Professional Development
 - Issuer: Kementerian Komunikasi dan Informatika Republik Indonesia bersama Gerakan Nasional Literasi Digital Siberkreasi
 - Issued: 10 September 2021
 - Certificate Number: 7271482/6-10526/LITDIG/2021
 
-[![View Certificate](https://img.shields.io/badge/VIEW_CERTIFICATE-0D1117?style=flat&logo=google&logoColor=00F5A0)](https://hwrhozeuzpfquknbmtmq.supabase.co/storage/v1/object/public/certificates/306393d7-bc80-4eb4-8840-4bb95c9602ac-22.Muhammad-Fais-Maulana.pdf)
+[View Certificate](https://hwrhozeuzpfquknbmtmq.supabase.co/storage/v1/object/public/certificates/306393d7-bc80-4eb4-8840-4bb95c9602ac-22.Muhammad-Fais-Maulana.pdf)
 
 ---
 
-## 📚 Currently Learning
+## 📚 CURRENTLY LEARNING
 
-- IT Support Fundamentals.
-- Computer Hardware & Troubleshooting.
-- Computer Networking.
-- Windows & Linux Administration.
-- Database Management.
-- Web Application Development.
+| AREA | LEARNING FOCUS |
+|:---|:---|
+| 🖥️ IT Support | Hardware & Software Troubleshooting |
+| 🌐 Networking | Network Fundamentals & Configuration |
+| ⚙️ System Administration | Windows & Linux Fundamentals |
+| 🗄️ Database | SQL & Database Management |
+| 💻 Development | Web Application Development |
 
 ---
 
-## 📊 GitHub Statistics
+## 📊 GITHUB STATISTICS
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=faismln14-svg&show_icons=true&theme=transparent&hide_border=true&title_color=00F5A0&icon_color=00F5A0&text_color=C9D1D9&bg_color=0D1117" alt="GitHub Stats">
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=faismln14-svg&layout=compact&hide_border=true&bg_color=0D1117&title_color=00F5A0&text_color=E6EDF3" alt="Most Used Languages"/>
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=faismln14-svg&layout=compact&theme=transparent&hide_border=true&title_color=00F5A0&text_color=C9D1D9&bg_color=0D1117" alt="Top Languages">
+<br/><br/>
 
-</div>
-
-<div align="center">
-
-<img width="70%" src="https://streak-stats.demolab.com?user=faismln14-svg&theme=dark&hide_border=true&background=0D1117&ring=00F5A0&fire=00F5A0&currStreakLabel=00F5A0" alt="GitHub Streak">
+<img width="70%" src="https://streak-stats.demolab.com/?user=faismln14-svg&theme=dark&hide_border=true&background=0D1117&ring=00F5A0&fire=00F5A0&currStreakLabel=00F5A0&sideLabels=E6EDF3&currStreakNum=E6EDF3&sideNums=E6EDF3&dates=8B949E" alt="GitHub Streak"/>
 
 </div>
 
 ---
 
-## 📈 Contribution Activity
+## 📈 CONTRIBUTION ACTIVITY
 
 <div align="center">
 
-<img src="https://gitshine.com/graph?username=faismln14-svg&bg_color=0D1117&color=C9D1D9&line=00F5A0&point=00F5A0&area=true&hide_border=true" width="100%" alt="GitHub Contribution Graph">
+<img src="https://raw.githubusercontent.com/faismln14-svg/faismln14-svg/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub Contribution Snake"/>
 
 </div>
 
 ---
 
-## 🤝 Let's Connect
-
-I'm always open to learning, sharing knowledge, and collaborating on technology projects.
-
-<p>
-  <a href="mailto:faismln14@gmail.com"><img src="https://img.shields.io/badge/EMAIL-0D1117?style=flat&logo=gmail&logoColor=00F5A0" alt="Email"></a>
-  &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/muhammad-fais-maulana"><img src="https://img.shields.io/badge/LINKEDIN-0D1117?style=flat&logo=linkedin&logoColor=00F5A0" alt="LinkedIn"></a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/faismln14-svg"><img src="https://img.shields.io/badge/GITHUB-0D1117?style=flat&logo=github&logoColor=00F5A0" alt="GitHub"></a>
-  &nbsp;·&nbsp;
-  <a href="https://faismln14-svg.github.io/portofolio-pais/"><img src="https://img.shields.io/badge/PORTFOLIO-0D1117?style=flat&logo=googlechrome&logoColor=00F5A0" alt="Portfolio"></a>
-</p>
-
----
+## 🤝 LET'S CONNECT
 
 <div align="center">
+
+**Interested in technology, IT support, and collaborative projects? Let's connect and share ideas.**
+
+<a href="mailto:faismln14@gmail.com"><img src="https://img.shields.io/badge/EMAIL-17251F?style=for-the-badge&logo=gmail&logoColor=00F5A0"/></a>
+<a href="https://www.linkedin.com/in/muhammad-fais-maulana"><img src="https://img.shields.io/badge/LINKEDIN-17251F?style=for-the-badge&logo=linkedin&logoColor=00F5A0"/></a>
+<a href="https://github.com/faismln14-svg"><img src="https://img.shields.io/badge/GITHUB-17251F?style=for-the-badge&logo=github&logoColor=00F5A0"/></a>
+<a href="https://faismln14-svg.github.io/portofolio-pais/"><img src="https://img.shields.io/badge/PORTFOLIO-17251F?style=for-the-badge&logo=googlechrome&logoColor=00F5A0"/></a>
+
+<br/><br/>
 
 ### FROM OPERATIONS TO TECHNOLOGY
 
-**Turning knowledge into practical solutions.**
+*Turning knowledge into practical solutions.*
 
-`FAIS.` · Informatics Engineering · Aspiring IT Support
+**FAIS. · Informatics Engineering · Aspiring IT Support**
+
+<br/>
+
+<img src="https://img.shields.io/badge/BUILDING-17251F?style=flat-square"/>
+<img src="https://img.shields.io/badge/LEARNING-17251F?style=flat-square"/>
+<img src="https://img.shields.io/badge/EVOLVING-17251F?style=flat-square"/>
 
 </div>
