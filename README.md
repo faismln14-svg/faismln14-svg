@@ -152,26 +152,31 @@ A personal website showcasing professional background, education, projects, cert
 
 ## 💼 Professional Experience
 
-**Warehouse Administrator**  
-2025 – Present
+### Warehouse Administrator
+**2025 – Present**
 
-- Handle warehouse administration and inventory documentation.
-- Monitor inventory information and stock records.
-- Use SAP ERP to support warehouse administration processes.
+- Manage warehouse administration and inventory documentation.
+- Monitor stock information and maintain inventory records.
+- Use SAP ERP to support warehouse administration activities.
+- Support accurate and organized operational reporting.
 
-**Warehouse Operator & Forklift Operator**  
-PT Dharma Perkasa Gemilang (Mulia Group)  
-2024 – 2025
+### Warehouse Operator & Forklift Operator
+**PT Dharma Perkasa Gemilang (Mulia Group) | 2024 – 2025**
 
-- Supported warehouse operational activities.
-- Performed material handling activities.
-- Operated forklifts in accordance with operational procedures.
+- Supported daily warehouse operational activities.
+- Assisted with material handling and warehouse processes.
+- Operated forklifts in accordance with operational procedures and safety standards.
+
+---
 
 ## 🎓 Education
 
-**Universitas Muhammadiyah Prof. Dr. Hamka (UHAMKA)**  
-S1 — Teknik Informatika  
+**Universitas Muhammadiyah Prof. Dr. Hamka (UHAMKA)**
+
+Bachelor's Degree — Informatics Engineering  
 2026 – Present
+
+---
 
 ## 📜 Certifications
 
@@ -179,36 +184,44 @@ S1 — Teknik Informatika
 - Forklift License.
 - Google Gemini Certificate.
 
+---
+
 ## 📚 Currently Learning
 
-- IT Support Fundamentals.
-- Hardware and Software Troubleshooting.
+I continuously develop my technical knowledge in:
+
+- IT Support and Technical Troubleshooting.
+- Computer Hardware and Software Fundamentals.
 - Computer Networking.
 - Windows and Linux Administration.
 - Database Management.
 - System and Application Support.
 
+---
+
 ## 📊 GitHub Statistics
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=faismln14-svg&show_icons=true&theme=transparent&hide_border=true&title_color=2E8B57&icon_color=2E8B57&text_color=808080" alt="GitHub Statistics" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=faisml14-svg&show_icons=true&theme=transparent&hide_border=true&title_color=2E8B57&icon_color=2E8B57&text_color=808080" alt="GitHub Statistics" />
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=faismln14-svg&layout=compact&theme=transparent&hide_border=true&title_color=2E8B57&text_color=808080" alt="Most Used Languages" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=faisml14-svg&layout=compact&theme=transparent&hide_border=true&title_color=2E8B57&text_color=808080" alt="Most Used Languages" />
 
 </div>
 
-## 🤝 Let's Connect
-
-I'm always open to learning, sharing knowledge, and collaborating on technology projects.
-
-- **Email:** faismln14@gmail.com
-- **LinkedIn:** [Muhammad Fais Maulana](https://www.linkedin.com/in/muhammad-fais-maulana)
-- **GitHub:** [faismln14-svg](https://github.com/faismln14-svg)
-
 ---
 
+## 🤝 Contact
+
+I'm open to learning opportunities, collaboration, and discussions about technology and information systems.
+
 <div align="center">
+
+[![Email](https://img.shields.io/badge/Email-faismln14%40gmail.com-2E8B57?style=flat-square&logo=gmail&logoColor=white)](mailto:faismln14@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Muhammad_Fais_Maulana-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muhammad-fais-maulana)
+[![GitHub](https://img.shields.io/badge/GitHub-faisml14--svg-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/faismln14-svg)
+
+<br/>
 
 **BUILD SYSTEMS · SOLVE PROBLEMS · KEEP LEARNING**
 
