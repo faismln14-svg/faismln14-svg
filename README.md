@@ -1,16 +1,19 @@
  <div align="center">
 
-<img src="./fais-banner-neon.png" width="100%" alt="FAIS Neon IT Support Banner">
+<img src="./fais-banner-neon.png" width="100%" alt="FAIS Neon Banner">
 
 # M. Fais Maulana
 
-### Informatics Engineering Student · UHAMKA
+### Warehouse Administrator | Informatics Engineering Student | Aspiring IT Support
 
-**Warehouse Administrator | Aspiring IT Support**
-
-[![Email](https://img.shields.io/badge/EMAIL-Contact-0D1117?style=for-the-badge&logo=gmail&logoColor=00F5A0)](mailto:faismln14@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-Connect-0D1117?style=for-the-badge&logo=linkedin&logoColor=00F5A0)](https://www.linkedin.com/in/muhammad-fais-maulana)
-[![GitHub](https://img.shields.io/badge/GITHUB-Profile-0D1117?style=for-the-badge&logo=github&logoColor=00F5A0)](https://github.com/faismln14-svg)
+<p>
+  <a href="mailto:faismln14@gmail.com"><img src="https://img.shields.io/badge/EMAIL-0D1117?style=for-the-badge&logo=gmail&logoColor=00F5A0" alt="Email"></a>
+  <a href="mailto:faismln14@gmail.com"><img src="https://img.shields.io/badge/CONTACT-0D1117?style=for-the-badge&logo=maildotru&logoColor=00F5A0" alt="Contact"></a>
+  <a href="https://www.linkedin.com/in/muhammad-fais-maulana"><img src="https://img.shields.io/badge/LINKEDIN-0D1117?style=for-the-badge&logo=linkedin&logoColor=00F5A0" alt="LinkedIn"></a>
+  <a href="https://www.linkedin.com/in/muhammad-fais-maulana"><img src="https://img.shields.io/badge/CONNECT-0D1117?style=for-the-badge&logo=handshake&logoColor=00F5A0" alt="Connect"></a>
+  <a href="https://github.com/faismln14-svg"><img src="https://img.shields.io/badge/GITHUB-0D1117?style=for-the-badge&logo=github&logoColor=00F5A0" alt="GitHub"></a>
+  <a href="https://github.com/faismln14-svg"><img src="https://img.shields.io/badge/PROFILE-0D1117?style=for-the-badge&logo=github&logoColor=00F5A0" alt="Profile"></a>
+</p>
 
 </div>
 
@@ -36,12 +39,12 @@ I enjoy learning new technologies and developing practical projects to improve m
 
 ## 🎯 Career Focus
 
-- 🖥️ IT Support & Technical Support
-- 🔧 Hardware and Software Troubleshooting
-- 🌐 Computer Networking Fundamentals
-- 💻 System Administration
-- 🗄️ Database Management
-- 📦 Warehouse Management Systems
+- IT Support & Technical Support
+- Hardware and Software Troubleshooting
+- Computer Networking Fundamentals
+- System Administration
+- Database Management
+- Warehouse Management Systems
 
 ---
 
@@ -50,32 +53,32 @@ I enjoy learning new technologies and developing practical projects to improve m
 ### 🖥️ IT Support & System
 
 <p>
-  <img src="https://img.shields.io/badge/IT_Support-0D1117?style=flat-square&logo=windows&logoColor=00F5A0" alt="IT Support">
-  <img src="https://img.shields.io/badge/Troubleshooting-0D1117?style=flat-square&logo=linux&logoColor=00F5A0" alt="Troubleshooting">
-  <img src="https://img.shields.io/badge/Networking_Basics-0D1117?style=flat-square&logo=cisco&logoColor=00F5A0" alt="Networking Basics">
-  <img src="https://img.shields.io/badge/System_Administration-0D1117?style=flat-square&logo=gnubash&logoColor=00F5A0" alt="System Administration">
+  <img src="https://img.shields.io/badge/IT_Support-0D1117?style=flat&logo=windows&logoColor=00F5A0" alt="IT Support">
+  <img src="https://img.shields.io/badge/Troubleshooting-0D1117?style=flat&logo=linux&logoColor=00F5A0" alt="Troubleshooting">
+  <img src="https://img.shields.io/badge/Networking_Basics-0D1117?style=flat&logo=cisco&logoColor=00F5A0" alt="Networking Basics">
+  <img src="https://img.shields.io/badge/System_Administration-0D1117?style=flat&logo=gnubash&logoColor=00F5A0" alt="System Administration">
 </p>
 
 ### 💻 Development & Database
 
 <p>
-  <img src="https://img.shields.io/badge/HTML5-0D1117?style=flat-square&logo=html5&logoColor=00F5A0" alt="HTML5">
-  <img src="https://img.shields.io/badge/CSS3-0D1117?style=flat-square&logo=css3&logoColor=00F5A0" alt="CSS3">
-  <img src="https://img.shields.io/badge/JavaScript-0D1117?style=flat-square&logo=javascript&logoColor=00F5A0" alt="JavaScript">
-  <img src="https://img.shields.io/badge/PHP-0D1117?style=flat-square&logo=php&logoColor=00F5A0" alt="PHP">
-  <img src="https://img.shields.io/badge/MySQL-0D1117?style=flat-square&logo=mysql&logoColor=00F5A0" alt="MySQL">
-  <img src="https://img.shields.io/badge/Supabase-0D1117?style=flat-square&logo=supabase&logoColor=00F5A0" alt="Supabase">
-  <img src="https://img.shields.io/badge/Bootstrap-0D1117?style=flat-square&logo=bootstrap&logoColor=00F5A0" alt="Bootstrap">
+  <img src="https://img.shields.io/badge/HTML5-0D1117?style=flat&logo=html5&logoColor=00F5A0" alt="HTML5">
+  <img src="https://img.shields.io/badge/CSS3-0D1117?style=flat&logo=css3&logoColor=00F5A0" alt="CSS3">
+  <img src="https://img.shields.io/badge/JavaScript-0D1117?style=flat&logo=javascript&logoColor=00F5A0" alt="JavaScript">
+  <img src="https://img.shields.io/badge/PHP-0D1117?style=flat&logo=php&logoColor=00F5A0" alt="PHP">
+  <img src="https://img.shields.io/badge/MySQL-0D1117?style=flat&logo=mysql&logoColor=00F5A0" alt="MySQL">
+  <img src="https://img.shields.io/badge/Supabase-0D1117?style=flat&logo=supabase&logoColor=00F5A0" alt="Supabase">
+  <img src="https://img.shields.io/badge/Bootstrap-0D1117?style=flat&logo=bootstrap&logoColor=00F5A0" alt="Bootstrap">
 </p>
 
 ### 🏢 Tools & Enterprise Systems
 
 <p>
-  <img src="https://img.shields.io/badge/SAP_ERP-0D1117?style=flat-square&logo=sap&logoColor=00F5A0" alt="SAP ERP">
-  <img src="https://img.shields.io/badge/GitHub-0D1117?style=flat-square&logo=github&logoColor=00F5A0" alt="GitHub">
-  <img src="https://img.shields.io/badge/VS_Code-0D1117?style=flat-square&logo=visualstudiocode&logoColor=00F5A0" alt="Visual Studio Code">
-  <img src="https://img.shields.io/badge/Inventory_Control-0D1117?style=flat-square&logoColor=00F5A0" alt="Inventory Control">
-  <img src="https://img.shields.io/badge/Warehouse_Management-0D1117?style=flat-square&logoColor=00F5A0" alt="Warehouse Management">
+  <img src="https://img.shields.io/badge/SAP_ERP-0D1117?style=flat&logo=sap&logoColor=00F5A0" alt="SAP ERP">
+  <img src="https://img.shields.io/badge/GitHub-0D1117?style=flat&logo=github&logoColor=00F5A0" alt="GitHub">
+  <img src="https://img.shields.io/badge/VS_Code-0D1117?style=flat&logo=visualstudiocode&logoColor=00F5A0" alt="VS Code">
+  <img src="https://img.shields.io/badge/Inventory_Control-0D1117?style=flat&logoColor=00F5A0" alt="Inventory Control">
+  <img src="https://img.shields.io/badge/Warehouse_Management-0D1117?style=flat&logoColor=00F5A0" alt="Warehouse Management">
 </p>
 
 ---
@@ -98,7 +101,7 @@ A web-based IT Service Management and Database Security Management prototype dev
 
 **Case Study:** Inspired by PT Mastersystem Infotama Tbk.
 
-[View Repository →](https://github.com/faismln14-svg/SIKBD-Project)
+[![View Project](https://img.shields.io/badge/VIEW_PROJECT-0D1117?style=for-the-badge&logo=github&logoColor=00F5A0)](https://github.com/faisml14-svg/SIKBD-Project)
 
 ### 02. SIM Pergudangan
 
@@ -115,7 +118,7 @@ A Warehouse Management Information System prototype designed to simulate warehou
 
 **Project Scope:** Academic prototype using simulated data; not connected to company internal systems.
 
-[View Repository →](https://github.com/faismln14-svg/sim-pergudangan)
+[![View Project](https://img.shields.io/badge/VIEW_PROJECT-0D1117?style=for-the-badge&logo=github&logoColor=00F5A0)](https://github.com/faisml14-svg/sim-pergudangan)
 
 ### 03. Personal Portfolio FAIS
 
@@ -123,7 +126,9 @@ A personal portfolio website showcasing professional experience, education, cert
 
 **Technology:** HTML · CSS · JavaScript
 
-[View Repository →](https://github.com/faismln14-svg/portofolio-pais)
+[![View Repository](https://img.shields.io/badge/VIEW_PROJECT-0D1117?style=for-the-badge&logo=github&logoColor=00F5A0)](https://github.com/faisml14-svg/portofolio-pais)
+
+[![Visit Portfolio](https://img.shields.io/badge/VISIT_PORTFOLIO-0D1117?style=for-the-badge&logo=googlechrome&logoColor=00F5A0)](https://faisml14-svg.github.io/portofolio-pais/)
 
 ---
 
@@ -158,11 +163,84 @@ S1 Teknik Informatika
 
 ---
 
-## 🏅 Certifications
+## 🏅 Certifications & Professional Development
 
-- K3 — Pesawat Angkat dan Angkut.
-- Forklift License — Pesawat Angkat dan Angkut.
-- Google Gemini Certificate.
+### 🦺 Occupational Health & Safety (K3)
+
+**01. Lisensi K3 Operator Forklift Kelas 2**
+
+- Category: K3 · Professional Certificate
+- Issuer: Kementerian Ketenagakerjaan RI
+- Issued: 6 August 2024
+- Valid Until: 6 August 2029
+
+[![View Certificate](https://img.shields.io/badge/VIEW_CERTIFICATE-0D1117?style=flat&logo=adobeacrobatreader&logoColor=00F5A0)](https://hwrhozeuzpfquknbmtmq.supabase.co/storage/v1/object/public/certificates/0a580f56-1ac7-4b1f-9558-2fdd84cd309e-Sertifikat-K3-Dan-Lisensi-K3-Bidabg-pesawat-angkat-dan-angkut.pdf)
+
+**02. Sertifikat Pembinaan Teknis K3 Pesawat Angkat dan Pesawat Angkut**
+
+- Category: K3 · Professional Certificate
+- Issuer: PT Esa Solusi Mandiri
+- Issued: 6 August 2024
+- Valid Until: 6 August 2029
+
+[![View Certificate](https://img.shields.io/badge/VIEW_CERTIFICATE-0D1117?style=flat&logo=adobeacrobatreader&logoColor=00F5A0)](https://hwrhozeuzpfquknbmtmq.supabase.co/storage/v1/object/public/certificates/bc17de3e-8c5c-422e-b26d-2325682a14fb-Sertifikat-K3-Dan-Lisensi-K3-Bidabg-pesawat-angkat-dan-angkut.pdf)
+
+### 🤖 Technology & Digital Learning
+
+**03. Google Gemini Certificate**
+
+- Category: Technology · AI Learning
+- Issuer: Artificial Intelligence
+- Issued: 21 November 2026
+- Valid Until: 27 November 2029
+
+[![View Certificate](https://img.shields.io/badge/VIEW_CERTIFICATE-0D1117?style=flat&logo=google&logoColor=00F5A0)](https://hwrhozeuzpfquknbmtmq.supabase.co/storage/v1/object/public/certificates/84ec599c-5588-444c-a117-113c2de93ef6-Sertifikat-Goggle-Gemini-Muhammad-Fais-Maulana.pdf)
+
+**04. Pendidikan Pemakai Perpustakaan**
+
+- Category: Education · Academic Development
+- Issuer: Universitas Muhammadiyah Prof. Dr. Hamka (UHAMKA)
+- Issued: 18 August 2026
+
+[![View Certificate](https://img.shields.io/badge/VIEW_CERTIFICATE-0D1117?style=flat&logo=googleclassroom&logoColor=00F5A0)](https://hwrhozeuzpfquknbmtmq.supabase.co/storage/v1/object/public/certificates/655ebad6-2df3-499b-a446-77341106e090-E-Sertificate-P3-UHAMKA-2026.pdf)
+
+**05. Future Tech Series – AI, Cyber Security & Software Engineering**
+
+- Category: Technology · AI Learning
+- Issuer: FTII UHAMKA
+- Issued: 4 July 2026
+- Topic: AI, Cyber Security & Software Engineering — Challenges and Information Security Threats in the Digitalization 5.0 Era.
+
+[![View Certificate](https://img.shields.io/badge/VIEW_CERTIFICATE-0D1117?style=flat&logo=google&logoColor=00F5A0)](https://hwrhozeuzpfquknbmtmq.supabase.co/storage/v1/object/public/certificates/aaa091c6-baa9-4ae1-8b44-25b9927ed000-E-Sertificate-Webinar-Muhammad-Fais-Maulana.pdf)
+
+**06. Automation Webinar UiPath x IOH**
+
+- Category: Technology · Automation Learning
+- Issuer: ONE Indonesia
+- Issued: 26 November 2026
+- Certificate Number: 29425/ONE-WEBINAR-SERTIF/XI/2026
+
+[![View Certificate](https://img.shields.io/badge/VIEW_CERTIFICATE-0D1117?style=flat&logo=uipath&logoColor=00F5A0)](https://hwrhozeuzpfquknbmtmq.supabase.co/storage/v1/object/public/certificates/97a76101-9c4c-4d5a-a831-d222d1fb768c-Muhammad-Fais-Maulana.pdf)
+
+**07. Webinar Nasional: Kesiapan Bandar Udara dalam Menghadapi Ancaman Keamanan Siber**
+
+- Category: Technology · Cyber Security
+- Issuer: Fakultas Ekonomi dan Bisnis, Universitas Dirgantara Marsekal Suryadarma
+- Issued: 4 January 2025
+- Certificate Number: SERT-FEB/UNSURYA/1/1/2025
+
+[![View Certificate](https://img.shields.io/badge/VIEW_CERTIFICATE-0D1117?style=flat&logo=googlemeet&logoColor=00F5A0)](https://hwrhozeuzpfquknbmtmq.supabase.co/storage/v1/object/public/certificates/c0c4581a-3598-4ad1-9870-c1d251c96cf7-Muhammad-Fais-Maulana-1-.pdf)
+
+### 🏅 Digital Literacy & Professional Development
+
+**08. Literasi Digital Nasional: Indonesia Makin Cakap Digital**
+
+- Category: Certificate · Professional Development
+- Issuer: Kementerian Komunikasi dan Informatika Republik Indonesia bersama Gerakan Nasional Literasi Digital Siberkreasi
+- Issued: 10 September 2021
+- Certificate Number: 7271482/6-10526/LITDIG/2021
+
+[![View Certificate](https://img.shields.io/badge/VIEW_CERTIFICATE-0D1117?style=flat&logo=google&logoColor=00F5A0)](https://hwrhozeuzpfquknbmtmq.supabase.co/storage/v1/object/public/certificates/306393d7-bc80-4eb4-8840-4bb95c9602ac-22.Muhammad-Fais-Maulana.pdf)
 
 ---
 
@@ -210,13 +288,13 @@ S1 Teknik Informatika
 I'm always open to learning, sharing knowledge, and collaborating on technology projects.
 
 <p>
-  📧 <a href="mailto:faismln14@gmail.com">Email</a>
-  &nbsp; · &nbsp;
-  💼 <a href="https://www.linkedin.com/in/muhammad-fais-maulana">LinkedIn</a>
-  &nbsp; · &nbsp;
-  💻 <a href="https://github.com/faismln14-svg">GitHub</a>
-  &nbsp; · &nbsp;
-  🌐 <a href="https://faismln14-svg.github.io/portofolio-pais/">Portfolio</a>
+  <a href="mailto:faismln14@gmail.com"><img src="https://img.shields.io/badge/EMAIL-0D1117?style=flat&logo=gmail&logoColor=00F5A0" alt="Email"></a>
+  &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/muhammad-fais-maulana"><img src="https://img.shields.io/badge/LINKEDIN-0D1117?style=flat&logo=linkedin&logoColor=00F5A0" alt="LinkedIn"></a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/faismln14-svg"><img src="https://img.shields.io/badge/GITHUB-0D1117?style=flat&logo=github&logoColor=00F5A0" alt="GitHub"></a>
+  &nbsp;·&nbsp;
+  <a href="https://faismln14-svg.github.io/portofolio-pais/"><img src="https://img.shields.io/badge/PORTFOLIO-0D1117?style=flat&logo=googlechrome&logoColor=00F5A0" alt="Portfolio"></a>
 </p>
 
 ---
