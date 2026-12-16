@@ -1,150 +1,153 @@
 
 <div align="center">
 
-<img src="fais-banner.svg" width="100%" alt="FAIS GitHub Banner">
+# FAIS.
 
-# M. Fais Maulana
+### M. FAIS MAULANA
 
-### Informatics Engineering Student · UHAMKA
+**Warehouse Administrator · Informatics Engineering Student · Future IT Support**
 
-**Warehouse Administrator | Aspiring IT Support**
+Building practical solutions through technology, information systems, and continuous learning.
 
-[![Email](https://img.shields.io/badge/Email-Contact%20Me-2E8B57?style=for-the-badge&logo=gmail&logoColor=white)](mailto:faismln14@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muhammad-fais-maulana)
-[![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/faismln14-svg)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-166534?style=flat-square&logo=googlechrome&logoColor=white)](https://github.com/faismln14-svg/portofolio-pais)
+[![GitHub](https://img.shields.io/badge/GitHub-faismln14--svg-181717?style=flat-square&logo=github)](https://github.com/faismln14-svg)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/muhammad-fais-maulana)
 
 </div>
 
 ---
 
-## 👋 About Me
+## About Me
 
-Hello! I'm **M. Fais Maulana**, an Informatics Engineering student at Universitas Muhammadiyah Prof. Dr. Hamka (UHAMKA).
+Hello! I'm **M. Fais Maulana**, an Informatics Engineering student at Universitas Muhammadiyah Prof. Dr. HAMKA (UHAMKA).
 
-I currently work as a **Warehouse Administrator**, with previous experience as a Warehouse Operator and Forklift Operator at PT Dharma Perkasa Gemilang (Mulia Group).
+I currently work as a **Warehouse Administrator**, with experience in warehouse operations, inventory management, and SAP ERP.
 
-My professional experience includes warehouse administration, inventory control, warehouse operations, and using **SAP ERP**.
+My interest in technology motivates me to explore information systems, database management, web development, and IT infrastructure.
 
-I'm interested in information technology, particularly **IT Support, troubleshooting, system administration, networking, and information systems**.
+I enjoy learning how technology can simplify workflows and solve real-world problems.
 
-I enjoy learning new technologies and developing practical projects to improve my technical skills.
+**Career Goal:** Growing into an IT Support professional with a strong foundation in information systems and technical problem-solving.
 
-## 🎯 Career Interests
+## Profile Overview
 
-- 🖥️ IT Support & Technical Support
-- 🔧 Hardware and Software Troubleshooting
-- 🌐 Computer Networking
-- 💻 System Administration
-- 🗄️ Database Management
-- 📦 Warehouse Management Systems
+| Category | Details |
+|---|---|
+| Education | S1 Informatics Engineering – UHAMKA |
+| Current Role | Warehouse Administrator |
+| Experience | Warehouse Operations & Inventory Control |
+| ERP | SAP ERP |
+| Interest | IT Support, Database, Web Development |
+| Career Goal | Future IT Support |
 
-## 🛠️ Skills & Technologies
+## Tech Stack & Tools
 
-### Web Development
+**Development**
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-
-### Database & Development Tools
-
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
+
+**Tools & Platforms**
+
+![SAP](https://img.shields.io/badge/SAP_ERP-0FA5E9?style=flat-square&logo=sap&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
+![XAMPP](https://img.shields.io/badge/XAMPP-FB7A24?style=flat-square&logo=xampp&logoColor=white)
 
-### Professional & Operational Skills
+## Featured Projects
 
-- SAP ERP
-- Warehouse Administration
-- Inventory Control
-- Stock Monitoring
-- Technical Documentation
+### 01. MSI Service Management
 
-## 🚀 Featured Projects
+**Web-Based Security Service Management System**
 
-### 01. Portfolio PAIS
+An academic project based on a case study of PT Mastersystem Infotama Tbk. This application simulates the management of security service requests for banking clients.
 
-Personal portfolio website showcasing professional experience, education, certificates, and technology projects.
+**Main Features**
+- Dashboard and bank client management
+- Security service management
+- Security service requests
+- Role-Based Access Control
+- Audit Log
+- Reports and data export (PDF, Excel, CSV)
 
-**Technology:** HTML · CSS · JavaScript
+**Technologies:** PHP, MySQL, PDO, Bootstrap, JavaScript.
 
-[View Repository](https://github.com/faismln14-svg/portofolio-pais)
+[View Repository →](https://github.com/faismln14-svg/SIKBD-Project)
+
+---
 
 ### 02. SIM Pergudangan
 
-A Warehouse Management Information System prototype designed to simulate inventory management, incoming goods, outgoing goods, stock monitoring, and reporting.
+**Warehouse Management Information System**
 
-**Technology:** HTML · CSS · JavaScript · LocalStorage
+A warehouse management system prototype designed to simulate inventory administration and warehouse activities.
 
-**Project Scope:** Academic prototype; not connected to company internal systems.
+**Main Features**
+- Product data management
+- Incoming and outgoing goods
+- Stock monitoring and stock opname
+- Warehouse location management
+- Reports
 
-[View Repository](https://github.com/faismln14-svg/sim-pergudangan)
+**Technologies:** HTML, CSS, JavaScript, LocalStorage.
 
-### 03. SIKBD — Sistem Informasi Keamanan Basis Data
+[View Repository →](https://github.com/faismln14-svg/sim-pergudangan)
 
-An academic web application developed to explore database security management, user administration, security incidents, and system auditing.
+---
 
-**Technology:** PHP · MySQL · Web Technologies
+### 03. Portfolio PAIS
 
-**Case Study:** PT Arunika Digital Nusantara
+**Personal Portfolio Website**
 
-[View Repository](https://github.com/faismln14-svg/SIKBD-Project)
+A personal portfolio website showcasing professional experience, education, technical skills, certificates, and development projects.
 
-## 📚 Currently Learning
+**Main Features**
+- Personal profile
+- Projects showcase
+- Certificates
+- Responsive interface
+- Portfolio administration
 
-- IT Support Fundamentals
-- Computer Hardware & Troubleshooting
-- Computer Networking
-- Windows & Linux Administration
-- Database Management
-- Web Application Development
+**Technologies:** HTML, CSS, JavaScript.
 
-## 🎓 Education
+[View Repository →](https://github.com/faismln14-svg/portofolio-pais)
 
-**Universitas Muhammadiyah Prof. Dr. Hamka (UHAMKA)**  
-S1 Teknik Informatika · 2026 – Present
+---
 
-## 💼 Professional Experience
+## Education
 
-**Warehouse Administrator**  
-2025 – Present
+| Institution | Period |
+|---|---|
+| SDN Sumber Jaya 05 | 2011 – 2017 |
+| SMPN 05 Tambun Selatan | 2017 – 2020 |
+| SMA Negeri 4 Tambun Selatan | 2020 – 2023 |
+| UHAMKA – S1 Teknik Informatika | 2026 – Present |
 
-- Warehouse administration and inventory documentation.
-- Monitoring inventory information.
-- Using SAP ERP for warehouse administration.
+## Certifications
 
-**Operator Warehouse & Operator Forklift**  
-PT Dharma Perkasa Gemilang (Mulia Group) · 2024 – 2025
+- K3 – Pesawat Angkat dan Angkut
+- Lisensi K3 Bidang Pesawat Angkat dan Angkut
+- Google Gemini Certificate
+- Other academic and professional certificates
 
-- Warehouse operational activities.
-- Material handling and forklift operation.
+## Let's Connect
 
-## 📊 GitHub Statistics
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=faismln14-svg&show_icons=true&theme=transparent&hide_border=true&title_color=2E8B57&icon_color=2E8B57&text_color=808080" alt="GitHub Stats">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=faismln14-svg&layout=compact&theme=transparent&hide_border=true&title_color=2E8B57&text_color=808080" alt="Top Languages">
-
-</div>
-
-## 🤝 Let's Connect
-
-I'm always open to learning, sharing knowledge, and collaborating on technology projects.
+I'm open to learning opportunities, collaboration, and discussions about technology, information systems, and IT Support.
 
 - **Email:** faismln14@gmail.com
 - **LinkedIn:** [Muhammad Fais Maulana](https://www.linkedin.com/in/muhammad-fais-maulana)
-- **GitHub:** [faismln14-svg](https://github.com/faismln14-svg)
+- **GitHub:** [@faismln14-svg](https://github.com/faismln14-svg)
 
 ---
 
 <div align="center">
 
-### BUILDING SYSTEMS · SOLVING PROBLEMS · LEARNING EVERY DAY
+**FAIS.**
 
-*Turning knowledge into practical solutions.*
+*Learning · Building · Improving*
 
 </div>
