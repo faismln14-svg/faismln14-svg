@@ -1,93 +1,113 @@
- <div align="center">
+# 👋 Hi, I'm M. Fais Maulana
 
-<img src="./fais-banner.svg" width="100%" alt="FAIS — IT Support, System and Operations" />
+\<p align="center">
+&#x20; \<img src="./fais-banner.svg" width="100%" alt="FAIS GitHub Banner" />
+\</p>
 
-# M. Fais Maulana
+\<h3 align="center">
+&#x20; Warehouse Administrator | Informatics Engineering Student | Aspiring IT Support
+\</h3>
 
-**Warehouse Administrator | Informatics Engineering Student | Aspiring IT Support**
-
-Building practical solutions through technology, systems, and continuous learning.
-
-[![Email](https://img.shields.io/badge/Email-Contact-2E8B57?style=flat-square&logo=gmail&logoColor=white)](mailto:faismln14@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muhammad-fais-maulana)
-[![GitHub](https://img.shields.io/badge/GitHub-Profile-24292F?style=flat-square&logo=github&logoColor=white)](https://github.com/faismln14-svg)
-
-</div>
+\<p align="center">
+&#x20; \<a href="[https://github.com/faismln14-svg](https://github.com/faismln14-svg)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge\&logo=github)" alt="GitHub"/>
+&#x20; \</a>
+&#x20; \<a href="[https://www.linkedin.com/in/muhammad-fais-maulana](https://www.linkedin.com/in/muhammad-fais-maulana)">
+&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)" alt="LinkedIn"/>
+&#x20; \</a>
+&#x20; \<a href="mailto\:faismln14\@gmail.com">
+&#x20;   \<img src="[https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email"/>
+&#x20; \</a>
+\</p>
 
 ---
 
 ## 👨‍💻 About Me
 
-Hello! I'm **M. Fais Maulana**, an active first-semester Informatics Engineering student at **Universitas Muhammadiyah Prof. Dr. Hamka (UHAMKA)**.
+I am **M. Fais Maulana**, a Warehouse Administrator and an active Informatics Engineering student at Universitas Muhammadiyah Prof. Dr. Hamka (UHAMKA).
 
-I currently work as a **Warehouse Administrator**, with previous experience as a Warehouse Operator and Forklift Operator at **PT Dharma Perkasa Gemilang (Mulia Group)**.
+I have professional experience in warehouse operations, inventory control, warehouse administration, and SAP ERP. I am also interested in information technology, particularly IT Support, system administration, and web-based application development.
 
-My professional experience includes warehouse administration, inventory control, operational documentation, and using **SAP ERP**.
+I enjoy learning new technologies and building practical projects to improve my technical and problem-solving skills.
 
-I am developing my technical knowledge and working toward a career in **IT Support and System Administration**. I am interested in troubleshooting, computer systems, networking fundamentals, database management, and application support.
+- 💼 Current Position: Warehouse Administrator
+- 🎓 Education: Active Student — Informatics Engineering, UHAMKA
+- 🏢 Previous Experience: Warehouse Operator & Forklift Operator
+- 🖥️ Enterprise System: SAP ERP
+- 🌱 Currently Learning: Web Development, Database Management, and IT Support
+- 🎯 Career Goal: IT Support / System Administration
+
+---
 
 ## 🎯 Career Focus
 
-| Focus Area | Skills & Interests |
-|---|---|
-| IT Support | Technical support and troubleshooting |
-| System Administration | Operating system fundamentals |
-| Networking | Network fundamentals and connectivity |
-| Database Management | MySQL and information systems |
-| Application Support | Application assistance and documentation |
-| Business Systems | SAP ERP and warehouse information systems |
+| Area                          | Description                                                |
+| ----------------------------- | ---------------------------------------------------------- |
+| IT Support                    | Troubleshooting, hardware, software, and technical support |
+| System Administration         | Operating systems, system configuration, and maintenance   |
+| Web Development               | Building practical web-based applications                  |
+| Database Management           | Database design, SQL, and data management                  |
+| Warehouse Information Systems | Inventory monitoring and warehouse administration systems  |
+
+---
 
 ## 🛠️ Skills & Technologies
 
-**Web Development**
+### Programming & Web Development
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+\<p>
+&#x20; \<img src="[https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge\&logo=css3\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)" />
+&#x20; \<img src="[https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge\&logo=php\&logoColor=white)" />
+\</p>
 
-**Database & Platforms**
+### Database & Tools
 
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
-![SAP ERP](https://img.shields.io/badge/SAP_ERP-0FA6D8?style=flat-square&logo=sap&logoColor=white)
+\<p>
+&#x20; \<img src="[https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge\&logo=supabase\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge\&logo=visualstudiocode\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/XAMPP-FB7A24?style=for-the-badge&logo=xampp&logoColor=white](https://img.shields.io/badge/XAMPP-FB7A24?style=for-the-badge\&logo=xampp\&logoColor=white)" />
+\</p>
 
-**Development Tools**
+### Enterprise & Operational Systems
 
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
-![XAMPP](https://img.shields.io/badge/XAMPP-FB7A24?style=flat-square&logo=xampp&logoColor=white)
+\<p>
+&#x20; \<img src="[https://img.shields.io/badge/SAP_ERP-0FA3E0?style=for-the-badge&logo=sap&logoColor=white](https://img.shields.io/badge/SAP_ERP-0FA3E0?style=for-the-badge\&logo=sap\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/Inventory_Control-2E8B57?style=for-the-badge](https://img.shields.io/badge/Inventory_Control-2E8B57?style=for-the-badge)" />
+&#x20; \<img src="[https://img.shields.io/badge/Warehouse_Management-356859?style=for-the-badge](https://img.shields.io/badge/Warehouse_Management-356859?style=for-the-badge)" />
+\</p>
 
-**Professional & Operational Skills**
-
-- Warehouse Administration
-- Inventory Control
-- Stock Monitoring
-- SAP ERP
-- Operational Documentation
+---
 
 ## 🚀 Featured Projects
 
 ### 01. MSI Service Management
 
-**IT Service Management & Database Security Simulation**
+**Web-Based IT Service Management System**
 
-An academic web application developed based on a case study of **PT Mastersystem Infotama Tbk**. The application simulates IT service request management, administrative approval, IT staff processing, activity auditing, and reporting.
+A web-based academic project designed around an IT service management case study inspired by PT Mastersystem Infotama Tbk.
 
-**Key Features**
+**Key Features:**
 
-- Role-based access for Admin, Staff IT, and Bank Client.
-- IT service request and approval workflow.
-- Service processing and status monitoring.
-- Audit log and reporting.
-- CSV, Excel, and PDF export.
+- Role-based access control (Admin, IT Staff, and Client).
+- IT service request management.
+- Request approval and processing workflow.
+- Audit log monitoring.
+- Reporting and data export (CSV, Excel, and PDF).
 
-**Technology:** PHP · MySQL · HTML · CSS · JavaScript
+**Technology:** PHP, MySQL, HTML, CSS, JavaScript.
 
-*Functionally tested in a local XAMPP environment using simulated data. This is an academic simulation, not a production system.*
+\<sub>Academic project tested locally using simulated data. Not an official system of PT Mastersystem Infotama Tbk.\</sub>
 
-[![Repository](https://img.shields.io/badge/View_Project-MSI_Service_Management-2E8B57?style=flat-square&logo=github&logoColor=white)](https://github.com/faismln14-svg/SIKBD-Project)
+\<p>
+&#x20; \<a href="[https://github.com/faismln14-svg/SIKBD-Project](https://github.com/faismln14-svg/SIKBD-Project)">
+&#x20;   \<img src="[https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge\&logo=github)" />
+&#x20; \</a>
+\</p>
 
 ---
 
@@ -97,31 +117,51 @@ An academic web application developed based on a case study of **PT Mastersystem
 
 A web-based prototype designed to simulate warehouse administration and inventory management processes.
 
-**Key Features**
+**Key Features:**
 
 - Product data management.
 - Incoming and outgoing goods records.
 - Stock monitoring and stock opname.
 - Warehouse location management.
-- Inventory reports.
+- Operational reports.
+- User and settings management.
 
-**Technology:** HTML · CSS · JavaScript · LocalStorage
+**Technology:** HTML, CSS, JavaScript, LocalStorage.
 
-*Academic prototype using simulated data; not connected to company internal systems.*
+\<sub>Prototype project using local simulation data. Not connected to any company's internal system.\</sub>
 
-[![Repository](https://img.shields.io/badge/View_Project-SIM_Pergudangan-2E8B57?style=flat-square&logo=github&logoColor=white)](https://github.com/faismln14-svg/sim-pergudangan)
+\<p>
+&#x20; \<a href="[https://github.com/faismln14-svg/sim-pergudangan](https://github.com/faismln14-svg/sim-pergudangan)">
+&#x20;   \<img src="[https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge\&logo=github)" />
+&#x20; \</a>
+\</p>
 
 ---
 
 ### 03. Personal Portfolio — FAIS
 
-**Personal Website & Professional Portfolio**
+**Personal Portfolio Website**
 
-A personal website showcasing professional background, education, projects, certificates, and contact information.
+A personal portfolio website to showcase my professional background, technical skills, academic journey, certifications, and projects.
 
-**Technology:** HTML · CSS · JavaScript
+**Key Features:**
 
-[![Repository](https://img.shields.io/badge/View_Project-Personal_Portfolio-2E8B57?style=flat-square&logo=github&logoColor=white)](https://github.com/faismln14-svg/portofolio-pais)
+- Professional profile.
+- Project showcase.
+- Skills and technologies.
+- Education and work experience.
+- Certifications.
+- Contact information.
+
+**Technology:** HTML, CSS, JavaScript.
+
+\<p>
+&#x20; \<a href="[https://github.com/faismln14-svg/portofolio-pais](https://github.com/faismln14-svg/portofolio-pais)">
+&#x20;   \<img src="[https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge\&logo=github)" />
+&#x20; \</a>
+\</p>
+
+---
 
 ## 💼 Professional Experience
 
@@ -129,75 +169,69 @@ A personal website showcasing professional background, education, projects, cert
 
 **2025 – Present**
 
-- Handle warehouse administration and inventory documentation.
-- Monitor inventory information and stock records.
-- Use SAP ERP to support warehouse administration processes.
-- Support accurate and organized operational reporting.
+- Manage warehouse administration and operational documentation.
+- Use SAP ERP to support warehouse data administration.
+- Monitor inventory data and stock records.
+- Support incoming and outgoing goods documentation.
+- Assist with warehouse reporting and data accuracy.
 
 ### Warehouse Operator & Forklift Operator
 
 **PT Dharma Perkasa Gemilang (Mulia Group) | 2024 – 2025**
 
-- Supported daily warehouse operational activities.
-- Assisted with material handling and warehouse processes.
-- Operated forklifts in accordance with operational procedures and safety standards.
+- Supported warehouse operational activities.
+- Handled material movement and warehouse processes.
+- Operated forklifts in accordance with operational and safety procedures.
+- Supported goods handling and warehouse organization.
+
+---
 
 ## 🎓 Education
 
 **Universitas Muhammadiyah Prof. Dr. Hamka (UHAMKA)**
 
-Undergraduate Student — Informatics Engineering  
+Undergraduate Student — Informatics Engineering
 2026 – Present
 
-*Active first-semester student.*
+*Active Student.*
+
+---
 
 ## 📜 Certifications
 
-- K3 — Pesawat Angkat dan Angkut.
-- Forklift License.
+- Occupational Health and Safety (K3) — Lifting and Transport Equipment.
+- Forklift Operator License.
 - Google Gemini Certificate.
 
-## 📚 Currently Learning
+---
 
-I continuously develop my technical knowledge in:
+## 🌱 Currently Learning
 
-- IT Support Fundamentals.
-- Computer Hardware and Software.
-- Technical Troubleshooting.
-- Computer Networking.
-- Windows and Linux Fundamentals.
-- Database Management.
-- System and Application Support.
+- IT Support and Technical Troubleshooting.
+- Computer Hardware and Software Maintenance.
+- Networking Fundamentals.
+- Linux and System Administration.
+- Database Management and SQL.
+- Web Application Development.
+
+---
 
 ## 📊 GitHub Statistics
 
-<div align="center">
+\<p align="center">   \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=faismln14-svg&show_icons=true&theme=dark&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=faismln14-svg\&show_icons=true\&theme=dark\&hide_border=true\&count_private=true)" alt="GitHub Statistics" />   \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=faismln14-svg&layout=compact&theme=dark&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=faismln14-svg\&layout=compact\&theme=dark\&hide_border=true)" alt="Most Used Languages" /> \</p>
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=faismln14-svg&show_icons=true&theme=transparent&hide_border=true&title_color=2E8B57&icon_color=2E8B57&text_color=808080" alt="GitHub Statistics" />
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=faismln14-svg&layout=compact&theme=transparent&hide_border=true&title_color=2E8B57&text_color=808080" alt="Most Used Languages" />
-
-</div>
+\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=faismln14-svg&theme=dark&hide_border=true](https://streak-stats.demolab.com?user=faismln14-svg\&theme=dark\&hide_border=true)" alt="GitHub Streak" /> \</p>
 
 ---
 
 ## 🤝 Let's Connect
 
-I'm open to learning opportunities, collaboration, and discussions about technology and information systems.
+I am open to learning opportunities, collaboration, and discussions related to information technology, IT Support, system administration, and web development.
 
-<div align="center">
+\<p align="center">   \<a href="mailto\:faismln14\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-faismln14%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-faismln14%40gmail.com-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" />   \</a>   \<a href="[https://www.linkedin.com/in/muhammad-fais-maulana](https://www.linkedin.com/in/muhammad-fais-maulana)">     \<img src="[https://img.shields.io/badge/LinkedIn-Muhammad_Fais_Maulana-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Muhammad_Fais_Maulana-0A66C2?style=for-the-badge\&logo=linkedin)" />   \</a> \</p>
 
-[![Email](https://img.shields.io/badge/Email-faismln14%40gmail.com-2E8B57?style=flat-square&logo=gmail&logoColor=white)](mailto:faismln14@gmail.com)
+\<p align="center">   \<b>Thank you for visiting my GitHub profile!\</b>\<br/>   \<i>Keep Learning, Keep Building, Keep Growing.\</i> \</p>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Muhammad_Fais_Maulana-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muhammad-fais-maulana)
-[![GitHub](https://img.shields.io/badge/GitHub-faismln14--svg-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/faismln14-svg)
-
-<br/>
-
-**BUILD SYSTEMS · SOLVE PROBLEMS · KEEP LEARNING**
-
-*Turning practical experience into technical solutions.*
-
-# FAIS.
-
-</div>
+\<p align="center">
+&#x20; \<b>FAIS.\</b>
+\</p>
