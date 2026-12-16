@@ -301,7 +301,7 @@ I'm always open to learning, sharing knowledge, and collaborating on technology 
 
 <div align="center">
 
-### BUILDING SYSTEMS · SOLVING PROBLEMS · LEARNING EVERY DAY
+### FROM OPERATIONS TO TECHNOLOGY
 
 **Turning knowledge into practical solutions.**
 
