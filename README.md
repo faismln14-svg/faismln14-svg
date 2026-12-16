@@ -248,7 +248,7 @@ Undergraduate Student — Informatics Engineering
 
 <p align="center">
   <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=faismln14-svg&bg_color=0D1117&color=C9D1D9&line=00F5A0&point=00F5A0&area=true&hide_border=true"
+    src="https://gitshine.com/graph?username=faismln14-svg&bg_color=0D1117&color=C9D1D9&line=00F5A0&point=00F5A0&area=true&hide_border=true"
     width="100%"
     alt="GitHub Contribution Activity Graph"
   />
