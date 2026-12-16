@@ -1,6 +1,6 @@
  <div align="center">
 
-<img src="fais-banner.svg" width="100%" alt="FAIS GitHub Banner" />
+<img src="./fais-banner.svg" width="100%" alt="FAIS — IT Support, System and Operations" />
 
 # M. Fais Maulana
 
@@ -18,11 +18,13 @@ Building practical solutions through technology, systems, and continuous learnin
 
 ## 👨‍💻 About Me
 
-Hello! I'm **M. Fais Maulana**, an Informatics Engineering student at **Universitas Muhammadiyah Prof. Dr. Hamka (UHAMKA)** and a Warehouse Administrator.
+Hello! I'm **M. Fais Maulana**, an active first-semester Informatics Engineering student at **Universitas Muhammadiyah Prof. Dr. Hamka (UHAMKA)**.
 
-I have professional experience in warehouse operations, inventory control, operational documentation, and **SAP ERP**. Previously, I worked as a Warehouse Operator and Forklift Operator at **PT Dharma Perkasa Gemilang (Mulia Group)**.
+I currently work as a **Warehouse Administrator**, with previous experience as a Warehouse Operator and Forklift Operator at **PT Dharma Perkasa Gemilang (Mulia Group)**.
 
-I am currently developing my technical capabilities and pursuing a career in **IT Support and System Administration**. My interests include troubleshooting, computer systems, networking fundamentals, database management, and application support.
+My professional experience includes warehouse administration, inventory control, operational documentation, and using **SAP ERP**.
+
+I am developing my technical knowledge and working toward a career in **IT Support and System Administration**. I am interested in troubleshooting, computer systems, networking fundamentals, database management, and application support.
 
 ## 🎯 Career Focus
 
@@ -60,7 +62,8 @@ I am currently developing my technical capabilities and pursuing a career in **I
 **Professional & Operational Skills**
 
 - Warehouse Administration
-- Inventory Control and Stock Monitoring
+- Inventory Control
+- Stock Monitoring
 - SAP ERP
 - Operational Documentation
 
@@ -70,9 +73,10 @@ I am currently developing my technical capabilities and pursuing a career in **I
 
 **IT Service Management & Database Security Simulation**
 
-An academic web application developed using a case study of **PT Mastersystem Infotama Tbk**. The application simulates IT service request management, administrative approval, IT staff processing, activity auditing, and reporting.
+An academic web application developed based on a case study of **PT Mastersystem Infotama Tbk**. The application simulates IT service request management, administrative approval, IT staff processing, activity auditing, and reporting.
 
 **Key Features**
+
 - Role-based access for Admin, Staff IT, and Bank Client.
 - IT service request and approval workflow.
 - Service processing and status monitoring.
@@ -83,7 +87,7 @@ An academic web application developed using a case study of **PT Mastersystem In
 
 *Functionally tested in a local XAMPP environment using simulated data. This is an academic simulation, not a production system.*
 
-[View Project Repository](https://github.com/faisml14-svg/SIKBD-Project)
+[![Repository](https://img.shields.io/badge/View_Project-MSI_Service_Management-2E8B57?style=flat-square&logo=github&logoColor=white)](https://github.com/faismln14-svg/SIKBD-Project)
 
 ---
 
@@ -94,6 +98,7 @@ An academic web application developed using a case study of **PT Mastersystem In
 A web-based prototype designed to simulate warehouse administration and inventory management processes.
 
 **Key Features**
+
 - Product data management.
 - Incoming and outgoing goods records.
 - Stock monitoring and stock opname.
@@ -104,7 +109,7 @@ A web-based prototype designed to simulate warehouse administration and inventor
 
 *Academic prototype using simulated data; not connected to company internal systems.*
 
-[View Project Repository](https://github.com/faisml14-svg/sim-pergudangan)
+[![Repository](https://img.shields.io/badge/View_Project-SIM_Pergudangan-2E8B57?style=flat-square&logo=github&logoColor=white)](https://github.com/faismln14-svg/sim-pergudangan)
 
 ---
 
@@ -112,71 +117,39 @@ A web-based prototype designed to simulate warehouse administration and inventor
 
 **Personal Website & Professional Portfolio**
 
-A personal website showcasing professional background, education, projects, certifications, and contact information.
-
-**Technology:** HTML · CSS · JavaScript
-
-[View Project Repository](https://github.com/faisml14-svg/portofolio-pais)
----
-
-### 02 — SIM Pergudangan
-
-**Warehouse Management Information System Prototype**
-
-A web-based prototype designed to simulate warehouse administration and inventory management processes.
-
-**Key Features**
-- Product data management.
-- Incoming and outgoing goods records.
-- Stock monitoring and stock opname.
-- Warehouse location management.
-- Inventory reports.
-
-**Technology:** HTML · CSS · JavaScript · LocalStorage
-
-*Academic prototype using simulated data; not connected to company internal systems.*
-
-[View SIM Pergudangan Repository](https://github.com/faismln14-svg/sim-pergudangan)
-
----
-
-### 03 — Personal Portfolio FAIS
-
-**Personal Website & Professional Portfolio**
-
 A personal website showcasing professional background, education, projects, certificates, and contact information.
 
 **Technology:** HTML · CSS · JavaScript
 
-[View Portfolio Repository](https://github.com/faismln14-svg/portofolio-pais)
+[![Repository](https://img.shields.io/badge/View_Project-Personal_Portfolio-2E8B57?style=flat-square&logo=github&logoColor=white)](https://github.com/faismln14-svg/portofolio-pais)
 
 ## 💼 Professional Experience
 
 ### Warehouse Administrator
+
 **2025 – Present**
 
-- Manage warehouse administration and inventory documentation.
-- Monitor stock information and maintain inventory records.
-- Use SAP ERP to support warehouse administration activities.
+- Handle warehouse administration and inventory documentation.
+- Monitor inventory information and stock records.
+- Use SAP ERP to support warehouse administration processes.
 - Support accurate and organized operational reporting.
 
 ### Warehouse Operator & Forklift Operator
+
 **PT Dharma Perkasa Gemilang (Mulia Group) | 2024 – 2025**
 
 - Supported daily warehouse operational activities.
 - Assisted with material handling and warehouse processes.
 - Operated forklifts in accordance with operational procedures and safety standards.
 
----
-
 ## 🎓 Education
 
 **Universitas Muhammadiyah Prof. Dr. Hamka (UHAMKA)**
 
-Bachelor's Degree — Informatics Engineering  
+Undergraduate Student — Informatics Engineering  
 2026 – Present
 
----
+*Active first-semester student.*
 
 ## 📜 Certifications
 
@@ -184,42 +157,40 @@ Bachelor's Degree — Informatics Engineering
 - Forklift License.
 - Google Gemini Certificate.
 
----
-
 ## 📚 Currently Learning
 
 I continuously develop my technical knowledge in:
 
-- IT Support and Technical Troubleshooting.
-- Computer Hardware and Software Fundamentals.
+- IT Support Fundamentals.
+- Computer Hardware and Software.
+- Technical Troubleshooting.
 - Computer Networking.
-- Windows and Linux Administration.
+- Windows and Linux Fundamentals.
 - Database Management.
 - System and Application Support.
-
----
 
 ## 📊 GitHub Statistics
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=faisml14-svg&show_icons=true&theme=transparent&hide_border=true&title_color=2E8B57&icon_color=2E8B57&text_color=808080" alt="GitHub Statistics" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=faismln14-svg&show_icons=true&theme=transparent&hide_border=true&title_color=2E8B57&icon_color=2E8B57&text_color=808080" alt="GitHub Statistics" />
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=faisml14-svg&layout=compact&theme=transparent&hide_border=true&title_color=2E8B57&text_color=808080" alt="Most Used Languages" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=faismln14-svg&layout=compact&theme=transparent&hide_border=true&title_color=2E8B57&text_color=808080" alt="Most Used Languages" />
 
 </div>
 
 ---
 
-## 🤝 Contact
+## 🤝 Let's Connect
 
 I'm open to learning opportunities, collaboration, and discussions about technology and information systems.
 
 <div align="center">
 
 [![Email](https://img.shields.io/badge/Email-faismln14%40gmail.com-2E8B57?style=flat-square&logo=gmail&logoColor=white)](mailto:faismln14@gmail.com)
+
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Muhammad_Fais_Maulana-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muhammad-fais-maulana)
-[![GitHub](https://img.shields.io/badge/GitHub-faisml14--svg-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/faismln14-svg)
+[![GitHub](https://img.shields.io/badge/GitHub-faismln14--svg-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/faismln14-svg)
 
 <br/>
 
@@ -227,6 +198,6 @@ I'm open to learning opportunities, collaboration, and discussions about technol
 
 *Turning practical experience into technical solutions.*
 
-**FAIS.**
+# FAIS.
 
 </div>
